@@ -1,6 +1,8 @@
 # Phone-cooler
 Repurposed pc fan into a phone cooler
 
+This is a personal project also used for Hack Club
+
 <img src="assets/fans.png" alt="Setup" width="200" height="200">
 
 # BOM
